@@ -12,6 +12,6 @@ Tokenize a sting in c++? [StringTokenizer.txt](https://github.com/richagithub/Co
 |  2  |  [Weighted Unifrom Strings](https://www.hackerrank.com/challenges/weighted-uniform-string/problem)   |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/Weighted_Uniform_String.cpp)  |
 
 |  3  |     |    |
-|    |     |    |
-|    |     |    |
-|    |     |    |
+|  4  |     |    |
+|  5  |     |    |
+|  6  |     |    |
