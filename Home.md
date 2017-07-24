@@ -2,8 +2,8 @@ Welcome to the Codes wiki!
 
 why-cant-we-use-double-pointer-to-represent-two-dimensional-arrays? [twoDArray.txt](https://github.com/richagithub/Codes/blob/master/twoDArray.txt)  
 Tokenize a sting in c++? [StringTokenizer.txt](https://github.com/richagithub/Codes/blob/master/StringTokenize.txt)  
-LaTreeX - online free TREE-PDF generator[LaTreeX - online free TREE-PDF generator](https://lautgesetz.com/latreex/)
-[recipe-to-improve-your-programming](http://mdotsabouri.blogspot.com/2014/10/my-recipe-to-improve-your-programming.html)
+LaTreeX - online free TREE-PDF generator[LaTreeX - online free TREE-PDF generator](https://lautgesetz.com/latreex/)  
+recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.blogspot.com/2014/10/my-recipe-to-improve-your-programming.html)
 
 
 * Strings
