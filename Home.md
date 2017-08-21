@@ -26,6 +26,13 @@ recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.
 |  1  |  [Even Tree](https://www.hackerrank.com/challenges/even-tree)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/Even%20Tree.cpp)  |  
 |  2  |  [ Breadth First Search: Shortest Reach ](https://www.hackerrank.com/challenges/bfsshortreach)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/bfsshortreach.cpp)  |
 
+# Greedy    
+| Sr |  Challenge   | Solution |  
+|:---:|:---:|:--:|
+|  1  |  [buy-maximum-stocks](https://www.hackerrank.com/contests/gs-codesprint/challenges/buy-maximum-stocks/problem)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/buy-maximum-stocks.cpp)  |    
+
+
+
 # Codechef
 | Sr |  Challenge   | Solution |
 |:---:|:---:|:--:|
