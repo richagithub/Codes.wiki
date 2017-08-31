@@ -5,7 +5,7 @@ Tokenize a sting in c++? [StringTokenizer.txt](https://github.com/richagithub/Co
 How to scan integers until newline?  [answer](https://discuss.codechef.com/questions/73459/how-to-scan-integers-until-newline)  
 Find Largest and second largest int with O(n) [answer](https://github.com/richagithub/Codes/blob/master/LargestnSecondLargInt.cpp)  
 Sort a string or char array ? [Answer](https://github.com/richagithub/Codes/blob/master/sortString.txt)  
-Permute give String and print all in lexicographically increasing  order. [TUTORIAL](https://github.com/richagithub/Codes/blob/master/PermuteLexicographically.txt)  
+Permute given String and print all in lexicographically increasing  order. [TUTORIAL](https://github.com/richagithub/Codes/blob/master/PermuteLexicographically.txt)  
 
 LaTreeX - online free TREE-PDF generator[LaTreeX - online free TREE-PDF generator](https://lautgesetz.com/latreex/)  
 recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.blogspot.com/2014/10/my-recipe-to-improve-your-programming.html)
