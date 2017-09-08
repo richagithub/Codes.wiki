@@ -6,7 +6,11 @@ How to scan integers until newline?  [answer](https://discuss.codechef.com/quest
 Find Largest and second largest int with O(n) [answer](https://github.com/richagithub/Codes/blob/master/LargestnSecondLargInt.cpp)  
 Sort a string or char array ? [Answer](https://github.com/richagithub/Codes/blob/master/sortString.txt)  
 Permute given String and print all in lexicographically increasing  order. [TUTORIAL](https://github.com/richagithub/Codes/blob/master/PermuteLexicographically.txt)    
-Calculate power of 2 upto 100000 . [program.cpp](https://github.com/richagithub/Codes/blob/master/calculatePowerOf2.cpp) `recursion` `dynamic programming`
+Calculate power of 2 upto 100000 . [program.cpp](https://github.com/richagithub/Codes/blob/master/calculatePowerOf2.cpp) `recursion` `dynamic programming`  
+Input/Output with File in C++  [codechef discuss](https://discuss.codechef.com/questions/90025/help-regarding-inputoutput-with-file-in-c)  
+ 
+    `freopen("input.txt","r",stdin);//redirects standard input`    
+    `freopen("output.txt","w",stdout);//redirects standard output`  
 
 LaTreeX - online free TREE-PDF generator[LaTreeX - online free TREE-PDF generator](https://lautgesetz.com/latreex/)  
 recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.blogspot.com/2014/10/my-recipe-to-improve-your-programming.html)
