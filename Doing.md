@@ -7,3 +7,6 @@
 ### SPOJ  
 *  [JAVAC](http://www.spoj.com/problems/JAVAC/) `string` `spoj`
 *  [BITMAP](http://www.spoj.com/problems/BITMAP/)
+
+### PRACTICE GOOGLE CODE JAM
+[LINK](https://codejam.withgoogle.com/codejam/past-contests )
