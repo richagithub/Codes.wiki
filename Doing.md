@@ -9,4 +9,9 @@
 *  [BITMAP](http://www.spoj.com/problems/BITMAP/)
 
 ### PRACTICE GOOGLE CODE JAM
-[LINK](https://codejam.withgoogle.com/codejam/past-contests )
+[LINK](https://codejam.withgoogle.com/codejam/past-contests )  
+
+*Amazon-> count no. of ways % 10^9+7- take at most k kilometers, for x distance home 
+       -> kth no. divisible by a or b
+* codechef-> ques 4,5,6
+*hackerrank-> prime xor , kingdom division (dp) , Abbreviation (dp) , modified fibonacci(dp).
