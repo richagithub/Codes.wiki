@@ -15,3 +15,4 @@
        -> kth no. divisible by a or b
 * codechef-> ques 4,5,6
 *hackerrank-> prime xor , kingdom division (dp) , Abbreviation (dp) , modified fibonacci(dp).
+           -> codeAgon : counting princess present
