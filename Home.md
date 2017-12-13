@@ -3,8 +3,8 @@ Welcome to the Codes wiki!
 Why-cant-we-use-double-pointer-to-represent-two-dimensional-arrays? [twoDArray.txt](https://github.com/richagithub/Codes/blob/master/twoDArray.txt)     
 Fast I/O Operation  [https://github.com/richagithub/Codes/blob/master/Fast_I%5CO.txt](https://github.com/richagithub/Codes/blob/master/Fast_I%5CO.txt)   
 
- `ios_base::sync_with_stdio(false);  
-        cin.tie(NULL);`
+ `ios_base::sync_with_stdio(false);        
+  cin.tie(NULL);`
 
 Tokenize a sting in c++? [StringTokenizer.txt](https://github.com/richagithub/Codes/blob/master/StringTokenize.txt)   
 How to scan integers until newline?  [answer](https://discuss.codechef.com/questions/73459/how-to-scan-integers-until-newline)  
