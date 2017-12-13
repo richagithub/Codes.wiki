@@ -33,7 +33,7 @@ Recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.
 |  3  |   |    |
 |  4  |    |    |
 
-## Graphs
+# Graphs
 | Sr |  Challenge   | Solution |
 |:---:|:---:|:--:|
 |  1  |  [Even Tree](https://www.hackerrank.com/challenges/even-tree)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/Even%20Tree.cpp)  |  
