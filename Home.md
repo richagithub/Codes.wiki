@@ -85,7 +85,7 @@ int main()
 ```   
 Output: `12 + i9`   
 
-Global Operator Function
+*Global Operator Function*
 ```
 class Complex {
 private:
@@ -106,9 +106,7 @@ Complex operator + (Complex const &c1, Complex const &c2)
 }
 ```   
  Following is the list of operators that cannot be overloaded.
-```
-  . (dot) 
-   :: 
-   ?: 
-   sizeof 
-```
+  `. (dot) `
+   `:: `
+   `?: `
+   `sizeof `
