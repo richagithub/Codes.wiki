@@ -53,4 +53,62 @@ Recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.
 # Codechef
 | Sr |  Challenge   | Solution |
 |:---:|:---:|:--:|
-|  1  |  [Chef and Sign Sequence](https://www.codechef.com/JULY17/problems/CHEFSIGN) |  [july17.cpp](https://github.com/richagithub/Codes/blob/master/Questions/codechef/CHEFSIGN.cpp)  |
+|  1  |  [Chef and Sign Sequence](https://www.codechef.com/JULY17/problems/CHEFSIGN) |  [july17.cpp](https://github.com/richagithub/Codes/blob/master/Questions/codechef/CHEFSIGN.cpp)  |    
+
+# Operator Overloading   
+*A simple and complete example*    
+
+```
+#include<iostream>
+using namespace std; 
+class Complex {
+private:
+    int real, imag;
+public:
+    Complex(int r = 0, int i =0)  {real = r;   imag = i;}
+    // This is automatically called when '+' is used with
+    // between two Complex objects
+    Complex operator + (Complex const &obj) {
+         Complex res;
+         res.real = real + obj.real;
+         res.imag = imag + obj.imag;
+         return res;
+    }
+    void print() { cout << real << " + i" << imag << endl; }
+};
+int main()
+{
+    Complex c1(10, 5), c2(2, 4);
+    Complex c3 = c1 + c2; // An example call to "operator+"
+    c3.print();
+}  
+```   
+Output: `12 + i9`   
+
+Global Operator Function
+```
+class Complex {
+private:
+    int real, imag;
+public:
+    Complex(int r = 0, int i =0)  {real = r;   imag = i;}
+    void print() { cout << real << " + i" << imag << endl; }
+ 
+// The global operator function is made friend of this class so
+// that it can access private members
+friend Complex operator + (Complex const &, Complex const &);
+};
+ 
+ 
+Complex operator + (Complex const &c1, Complex const &c2)
+{
+     return Complex(c1.real + c2.real, c1.imag + c2.imag);
+}
+```   
+ Following is the list of operators that cannot be overloaded.
+```
+  . (dot) 
+   :: 
+   ?: 
+   sizeof 
+```
