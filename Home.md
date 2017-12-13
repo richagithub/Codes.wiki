@@ -17,7 +17,7 @@ Input/Output with File in C++  [codechef discuss](https://discuss.codechef.com/q
     freopen("input.txt","r",stdin);//redirects standard input    
     freopen("output.txt","w",stdout);//redirects standard output  
 
-[Operator Overloading](#graphs)       
+[Operator Overloading](#operator-overloading)       
 LaTreeX - online free TREE-PDF generator[LaTreeX - online free TREE-PDF generator](https://lautgesetz.com/latreex/)  
 Recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.blogspot.com/2014/10/my-recipe-to-improve-your-programming.html)
 
