@@ -29,37 +29,37 @@ BFS in Grid [Shortest Path in matrix using BFS](https://github.com/richagithub/C
 * Graphs
 
 # Strings
-| Sr |  Challenge   | Solution |
-|:---:|:---:|:--:|
+| Sr |  Challenge   | Solution |  Tags  |      
+|:---:|:---:|:--:|:--:|
 |  1  |  [Seperate the Numbers](https://www.hackerrank.com/challenges/separate-the-numbers)   |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/Seperate_the_numbers.cpp)  |
 |  2  |  [Weighted Unifrom Strings](https://www.hackerrank.com/challenges/weighted-uniform-string/problem)   |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/Weighted_Uniform_String.cpp)  |
-|  3  |   |    |
-|  4  |    |    |
+|  3  |   |    |    | 
+|  4  |    |    |     |
 
 # Graphs
-| Sr |  Challenge   | Solution |
-|:---:|:---:|:--:|
+| Sr |  Challenge   | Solution | Tags  |   
+|:---:|:---:|:--:|:--:|
 |  1  |  [Even Tree](https://www.hackerrank.com/challenges/even-tree)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/Even%20Tree.cpp)  |  
 |  2  |  [ Breadth First Search: Shortest Reach ](https://www.hackerrank.com/challenges/bfsshortreach)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/bfsshortreach.cpp)  |   
 |  3  |  [ Red Knight's Shortest Path ](https://www.hackerrank.com/contests/world-codesprint-12/challenges/red-knights-shortest-path/problem)  |  [WorldCodeSprint12.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/World%20CodeSprint%2012/RedKnightShortestPath.cpp) |   
-|  4  |  [Coloring a Tree](http://codeforces.com/contest/902/problem/B) |  [902B.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Codeforces/Coloring%20a%20Tree%20902B.cpp)  | `dfs`   
+|  4  |  [Coloring a Tree](http://codeforces.com/contest/902/problem/B) |  [902B.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Codeforces/Coloring%20a%20Tree%20902B.cpp)  | `dfs` |   
 
 
 # Greedy    
-| Sr |  Challenge   | Solution |  
-|:---:|:---:|:--:|
-|  1  |  [buy-maximum-stocks](https://www.hackerrank.com/contests/gs-codesprint/challenges/buy-maximum-stocks/problem)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/buy-maximum-stocks.cpp)  |    
+| Sr |  Challenge   | Solution | Tags  | 
+|:---:|:---:|:--:|:--:|
+|  1  |  [buy-maximum-stocks](https://www.hackerrank.com/contests/gs-codesprint/challenges/buy-maximum-stocks/problem)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/buy-maximum-stocks.cpp)  |   |    
 
 # Dynamic Programming    
-| Sr |  Challenge   | Solution |    
-|:---:|:---:|:--:|  
-|  1  |  [trader-profit](https://www.hackerrank.com/contests/gs-codesprint/challenges/trader-profit)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/trader-profit.cpp)  |      
+| Sr |  Challenge   | Solution |  Tags  |       
+|:---:|:---:|:--:|:--:|    
+|  1  |  [trader-profit](https://www.hackerrank.com/contests/gs-codesprint/challenges/trader-profit)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/trader-profit.cpp)  |    |       
 
 
 # Codechef
-| Sr |  Challenge   | Solution |
-|:---:|:---:|:--:|
-|  1  |  [Chef and Sign Sequence](https://www.codechef.com/JULY17/problems/CHEFSIGN) |  [july17.cpp](https://github.com/richagithub/Codes/blob/master/Questions/codechef/CHEFSIGN.cpp)  |    
+| Sr |  Challenge   | Solution | Tags  |
+|:---:|:---:|:--:|:--:|   
+|  1  |  [Chef and Sign Sequence](https://www.codechef.com/JULY17/problems/CHEFSIGN) |  [july17.cpp](https://github.com/richagithub/Codes/blob/master/Questions/codechef/CHEFSIGN.cpp)  |    |     
 
 # Operator Overloading   
 *A simple and complete example*    
