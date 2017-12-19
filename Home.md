@@ -41,7 +41,9 @@ BFS in Grid [Shortest Path in matrix using BFS](https://github.com/richagithub/C
 |:---:|:---:|:--:|
 |  1  |  [Even Tree](https://www.hackerrank.com/challenges/even-tree)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/Even%20Tree.cpp)  |  
 |  2  |  [ Breadth First Search: Shortest Reach ](https://www.hackerrank.com/challenges/bfsshortreach)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/bfsshortreach.cpp)  |   
-|  3  |  [ Red Knight's Shortest Path ](https://www.hackerrank.com/contests/world-codesprint-12/challenges/red-knights-shortest-path/problem)  |  [WorldCodeSprint12.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/World%20CodeSprint%2012/RedKnightShortestPath.cpp) | 
+|  3  |  [ Red Knight's Shortest Path ](https://www.hackerrank.com/contests/world-codesprint-12/challenges/red-knights-shortest-path/problem)  |  [WorldCodeSprint12.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/World%20CodeSprint%2012/RedKnightShortestPath.cpp) |   
+|  4  |  [Coloring a Tree](http://codeforces.com/contest/902/problem/B) |  [902B.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Codeforces/Coloring%20a%20Tree%20902B.cpp)  | `dfs`   
+
 
 # Greedy    
 | Sr |  Challenge   | Solution |  
