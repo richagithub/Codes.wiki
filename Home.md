@@ -59,7 +59,10 @@ BFS in Grid [Shortest Path in matrix using BFS](https://github.com/richagithub/C
 # Codechef
 | Sr |  Challenge   | Solution | Tags  |
 |:---:|:---:|:--:|:--:|   
-|  1  |  [Chef and Sign Sequence](https://www.codechef.com/JULY17/problems/CHEFSIGN) |  [july17.cpp](https://github.com/richagithub/Codes/blob/master/Questions/codechef/CHEFSIGN.cpp)  |    |     
+|  1  |  [Chef and Sign Sequence](https://www.codechef.com/JULY17/problems/CHEFSIGN) |  [july17.cpp](https://github.com/richagithub/Codes/blob/master/Questions/codechef/CHEFSIGN.cpp)  |    |   
+|  2  | [Beautiful Array](https://www.codechef.com/COOK89/problems/BTAR)  |  [COOK89.cpp](https://github.com/richagithub/Codes/blob/master/Questions/codechef/BTAR.cpp)  | `Modular Operation`    
+ `Greedy Algorithms`   |   
+     
 
 # Operator Overloading   
 *A simple and complete example*    
