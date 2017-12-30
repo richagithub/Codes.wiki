@@ -9,7 +9,7 @@ return 0;
 }
 ```
 
-**Similar to string in java....  ** 
+**Similar to string in java** 
 Like:   
 _Comparision_  =>    a[i]==b[i]    ,   a==b  ;   
 _CharAt_       =>    a[i];   
