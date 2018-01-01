@@ -19,7 +19,9 @@ Input/Output with File in C++  [codechef discuss](https://discuss.codechef.com/q
     freopen("input.txt","r",stdin);//redirects standard input    
     freopen("output.txt","w",stdout);//redirects standard output  
 
-[Operator Overloading](#operator-overloading)       
+[Operator Overloading](#operator-overloading)   
+[STL](#stl)          
+[Trick - count digits in a factorial](#trick-1)   
 LaTreeX - online free TREE-PDF generator[LaTreeX - online free TREE-PDF generator](https://lautgesetz.com/latreex/)  
 Recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.blogspot.com/2014/10/my-recipe-to-improve-your-programming.html)   
 BFS in Grid [Shortest Path in matrix using BFS](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/World%20CodeSprint%2012/RedKnightShortestPath.cpp)  
@@ -117,4 +119,27 @@ Complex operator + (Complex const &c1, Complex const &c2)
   `. (dot) `
    `:: `
    `?: `
-   `sizeof `
+   `sizeof `   
+
+
+#  STL      
+log base 10    -     `log10(<number>)`    
+floor          -     `floor(x)`      
+
+
+#   Tricks-1   
+**Count digits in factorial**   -[https://www.geeksforgeeks.org/count-digits-factorial-set-1/](https://www.geeksforgeeks.org/count-digits-factorial-set-1/)   
+
+We know,   
+log(a*b) = log(a) + log(b)   
+
+Therefore   
+log( n! ) = log(1*2*3....... * n)    
+          = log(1) + log(2) + ........ +log(n)   
+
+Now, observe that the floor value of log base    
+10 increased by 1, of any number, gives the   
+number of digits present in that number.   
+   
+Hence, output would be : floor(log(n!)) + 1.   
+       
