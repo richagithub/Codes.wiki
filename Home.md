@@ -30,6 +30,11 @@ BFS in Grid [Shortest Path in matrix using BFS](https://github.com/richagithub/C
 * Strings
 * Graphs
 
+# BitMasking   
+| Sr |  Challenge   | Solution |  Tags  |         
+|:---:|:---:|:--:|:--:|   
+|  1  |  [winning-lottery-ticket](https://www.hackerrank.com/contests/hackerrank-hiring-contest/challenges/winning-lottery-ticket)  |  [solution.cpp](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/winning-lottery-ticket.cpp) | `hackerrank` `hiring`   |   
+
 # Strings
 | Sr |  Challenge   | Solution |  Tags  |      
 |:---:|:---:|:--:|:--:|
