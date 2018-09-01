@@ -25,7 +25,12 @@ Input/Output with File in C++  [codechef discuss](https://discuss.codechef.com/q
 LaTreeX - online free TREE-PDF generator[LaTreeX - online free TREE-PDF generator](https://lautgesetz.com/latreex/)  
 Recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.blogspot.com/2014/10/my-recipe-to-improve-your-programming.html)   
 BFS in Grid [Shortest Path in matrix using BFS](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/World%20CodeSprint%2012/RedKnightShortestPath.cpp)  
-
+Udemy video downloading by youtube-dl pip of python:
+```
+PS D:\UDEMY\UDEMY ANGULAR> youtube-dl -u multipremp@gmail.com -p Ayranika@2017 -cio "%(playlist_index)s-%(title)s.
+(ext)s" https://www.udemy.com/the-complete-angular-master-class/learn/v4/content
+```
+REF: [https://stackoverflow.com/questions/41931230/how-to-download-udemy-videos](https://stackoverflow.com/questions/41931230/how-to-download-udemy-videos)
 
 * Strings
 * Graphs
