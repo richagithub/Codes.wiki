@@ -32,6 +32,9 @@ PS D:\UDEMY\UDEMY ANGULAR> youtube-dl -u multipremp@gmail.com -p Ayranika@2017 -
 ```
 REF: [https://stackoverflow.com/questions/41931230/how-to-download-udemy-videos](https://stackoverflow.com/questions/41931230/how-to-download-udemy-videos)
 
+### Notes
+list for cp [https://github.com/lnishan/awesome-competitive-programming](https://github.com/lnishan/awesome-competitive-programming)
+
 * Strings
 * Graphs
 
