@@ -22,6 +22,7 @@ Input/Output with File in C++  [codechef discuss](https://discuss.codechef.com/q
 [Operator Overloading](#operator-overloading)   
 [STL](#stl)          
 [Trick - count digits in a factorial](#trick-1)   
+
 LaTreeX - online free TREE-PDF generator[LaTreeX - online free TREE-PDF generator](https://lautgesetz.com/latreex/)  
 Recipe-to-improve-your-programming[mdotsabouri.blogspot.com](http://mdotsabouri.blogspot.com/2014/10/my-recipe-to-improve-your-programming.html)   
 BFS in Grid [Shortest Path in matrix using BFS](https://github.com/richagithub/Codes/blob/master/Questions/Hackerrank/World%20CodeSprint%2012/RedKnightShortestPath.cpp)  
