@@ -19,6 +19,14 @@ Input/Output with File in C++  [codechef discuss](https://discuss.codechef.com/q
     freopen("input.txt","r",stdin);//redirects standard input    
     freopen("output.txt","w",stdout);//redirects standard output  
 
+If error comes for 'To disable deprecation' in VS , then use:  
+_CRT_SECURE_NO_WARNINGS defines must be placed before headers such as stdio.h are included, otherwise they're useless.
+```
+    #define _CRT_SECURE_NO_WARNINGS
+    #include <stdio.h>
+    ...
+```
+
 [Operator Overloading](#operator-overloading)   
 [STL](#stl)          
 [Trick - count digits in a factorial](#trick-1)   
